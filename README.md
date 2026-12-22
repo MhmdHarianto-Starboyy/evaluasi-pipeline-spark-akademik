@@ -37,7 +37,7 @@ https://colab.research.google.com/github/<username>/evaluasi-pipeline-spark-akad
 
 Kebutuhan: RAM minimal 12 GB, disk kosong sekitar 30 GB, waktu eksekusi penuh 1-3 jam.
 
-> **Hanya Ketua** yang menjalankan notebook penuh (dataset 5 GB). Anggota lain memakai file di folder `hasil/` untuk analisis.
+> **Hanya Imelda Anggota 4** yang menjalankan notebook penuh (dataset 5 GB). Anggota lain memakai file di folder `hasil/` untuk analisis.
 
 Untuk mencoba kode dengan cepat, ubah sementara `TARGET_GB = 0.3` dan beri komentar pada baris `assert full_gb > 5`. **Kembalikan ke semula sebelum commit.**
 
