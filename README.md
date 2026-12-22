@@ -11,11 +11,11 @@ Repo ini berisi notebook yang mengevaluasi efisiensi pipeline data engineering (
 
 | No | Nama | Peran | Bagian Notebook | Branch |
 |---|---|---|---|---|
-| 1 | Muhammad Harianto | Ketua | Bagian 1-6: Latar belakang, Setup, Seed Hugging Face, Pembangkitan dataset. Menjalankan eksperimen berat satu kali. Review dan merge Pull Request. | `ketua-bagian-awal` |
-| 2 | Taqiya | Anggota 1 | Bagian 7-8: Implementasi pipeline dan Eksperimen A (skalabilitas) | `taqiya-pipeline-eksp-a` |
+| 1 | Muhammad Harianto | Ketua | Bagian 1-6: Latar belakang, Setup, Seed Hugging Face, Pembangkitan dataset. Review dan merge Pull Request. | `ketua-bagian-awal` |
+| 2 | Taqiya | Anggota 1 | Bagian 7-8: Implementasi pipeline dan Eksperimen A (skalabilitas), Mengerjakan Laporan | `taqiya-pipeline-eksp-a` |
 | 3 | Elisabet | Anggota 2 | Bagian 9 dan 11: Eksperimen B (CSV vs Parquet) dan Validasi | `elisabeth-eksp-b-validasi` |
 | 4 | Anggun | Anggota 3 | Bagian 10 dan 12: Eksperimen C (shuffle partitions) dan Ringkasan | `anggun-eksp-c-ringkasan` |
-| 5 | Imelda | Anggota 4 | Bagian 13-15: Pembahasan, Kesimpulan, Referensi, laporan dan PPT | `imelda-pembahasan-kesimpulan` |
+| 5 | Imelda | Anggota 4 | Bagian 13-15: Menjalankan eksperimen berat satu kali, Pembahasan, Kesimpulan, Referensi.  | `imelda-pembahasan-kesimpulan` |
 
 ## Struktur Repo
 
