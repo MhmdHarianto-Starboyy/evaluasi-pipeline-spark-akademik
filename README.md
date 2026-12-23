@@ -15,7 +15,7 @@ Repo ini berisi notebook yang mengevaluasi efisiensi pipeline data engineering (
 | 2 | Taqiya | Anggota 1 | Bagian 7-8: Implementasi pipeline dan Eksperimen A (skalabilitas), Mengerjakan Laporan dan PPT| `taqiya-pipeline-eksp-a` |
 | 3 | Elisabet | Anggota 2 | Bagian 9 dan 11: Eksperimen B (CSV vs Parquet) dan Validasi, Mengerjakan Laporan dan PPT. | `elisabeth-eksp-b-validasi` |
 | 4 | Anggun | Anggota 3 | Bagian 10 dan 12: Eksperimen C (shuffle partitions) dan Ringkasan, Mengerjakan Laporan dan PPT. | `anggun-eksp-c-ringkasan` |
-| 5 | Imelda | Anggota 4 | Bagian 13-15: Menjalankan eksperimen berat satu kali, Pembahasan, Kesimpulan, Referensi. Mengerjakan Laporan dan PPT. | `imelda-pembahasan-kesimpulan` |
+| 5 | Imelda | Anggota 4 | Bagian 13-15: Menjalankan eksperimen berat satu kali, Pembahasan, Kesimpulan, Referensi. Mengerjakan Laporan dan PPT. | `main` |
 
 ## Struktur Repo
 
